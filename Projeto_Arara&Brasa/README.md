@@ -1,4 +1,3 @@
-README.MD para a tarefa 8 (descrição das funcionalidades):
 
 # Arara e Brasa
 
